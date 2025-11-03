@@ -1,0 +1,30 @@
+.right menu{ 
+float: right;
+
+}
+
+nav a {
+text-decoration: none;
+margin: 0 25px;
+color: black;
+}
+
+nav {
+background-color: aqua;
+margin: -8px;
+padding: 10px 20px;
+}
+
+article{
+display: inline-block;
+margin: 10px;
+text-align: left;
+}
+
+.artikuj{
+
+
+    
+}
+
+
